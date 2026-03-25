@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subagent Baton"
+  short_description: "Baton handoffs for one worker subagent"
+  default_prompt: "Use the baton protocol: keep one active owner, one dormant side, one shared blocker-state document, bounded iterations, control markers, and verified baton transfer only after the first raw failing boundary crosses sides."
